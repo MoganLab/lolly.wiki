@@ -7,3 +7,4 @@
 | [3](3)  | DONE | jingkaimori | MSVC | Port lolly to msvc |
 | [4](4)  | | Pluto | CICD | CICD on Gitee/Github/Codeberg |
 | [5](5)  | DONE | Da | Package | Use lolly as a package in Mogan |
+| [6](6)  | DONE | Da | Lolly 1.0.0 | First Lolly stable release  |
